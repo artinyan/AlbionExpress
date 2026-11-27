@@ -29,6 +29,22 @@ This public repository contains:
 - Application screenshots
 - Selected code samples
 
+## Project Resources
+
+Explore the different sections of the AlbionExpress portfolio:
+
+- [Documentation Overview](Documentation/README.md)
+- [Architecture Overview](Documentation/Architecture/README.md)
+- [Development Log](Documentation/Development-Log.md)
+- [Screenshots](Screenshots/README.md)
+- [Code Samples](Code-Samples/README.md)
+
+## Project Development
+
+AlbionExpress is actively being developed. The public portfolio
+will be updated with selected technical examples, documentation
+and screenshots as the project progresses.
+
 ## Development Status
 
 **Status: In Development**
