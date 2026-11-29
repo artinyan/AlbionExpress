@@ -17,6 +17,16 @@ It provides a chronological overview of the project's progress, technical improv
 - Created the public `AlbionExpress` portfolio repository.
 - Established the initial public documentation structure.
 
+### 29 November 2026 – Initial Data and Entity Structure
+
+**Milestone: Initial Domain Model and Validation Structure**
+
+- Created the initial data-related classes.
+- Implemented the initial entity classes.
+- Added enumeration types.
+- Created entity validation classes.
+- Established the initial foundation for the application's data model and validation logic.
+
 ## Future Updates
 
 Further milestones, technical improvements and significant development activities will be documented here as the project progresses.
