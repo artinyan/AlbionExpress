@@ -27,6 +27,18 @@ It provides a chronological overview of the project's progress, technical improv
 - Created entity validation classes.
 - Established the initial foundation for the application's data model and validation logic.
 
+### 30 November 2026 – Initial Database Migration
+
+**Milestone: Domain Model and Database Initialization**
+
+- Added collection properties to the domain model.
+- Created the initial Entity Framework Core migration (`Initial`).
+- Applied the migration successfully.
+- Successfully created the application database using Entity Framework Core.
+- Established the initial database structure based on the domain model.
+
+This milestone establishes the initial database foundation for the AlbionExpress application.
+
 ## Future Updates
 
 Further milestones, technical improvements and significant development activities will be documented here as the project progresses.
